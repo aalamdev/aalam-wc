@@ -1,7 +1,7 @@
 {
   "name": "aalam-wc",
   "description": "aalam-wc is a Javascript library for building user interface.",
-  "version": "0.0.18",
+  "version": "0.0.19",
   "keywords": [
     "aalam-wc",
     "aalam web components"
@@ -12,19 +12,19 @@
   "main": "./dist/index.js",
   "module": "./dist/index.js",
   "exports": {
-      ".": "./dist/index.js"
+    ".": "./dist/index.js"
   },
   "files": [
-      "dist",
-      "README.md",
-      "LICENSE"
+    "dist",
+    "README.md",
+    "LICENSE"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/aalamdev/aalam-wc.git"
   },
   "bugs": {
-      "url": "https://github.com/aalamdev/aalam-wc/issues"
+    "url": "https://github.com/aalamdev/aalam-wc/issues"
   },
   "scripts": {
     "dev": "vite",
